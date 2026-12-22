@@ -1,6 +1,17 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 
+int validate_parameters(int a)
+{
+    if (a > 0)
+    {
+        return 1;
+    }
+    else
+    {
+        return 0;
+    }
+}
 double area_triangle(double a)
 {
     return a * a / 2.0;

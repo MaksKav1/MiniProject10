@@ -106,27 +106,27 @@ $$S=\frac{a^2}{2}$$
 
 ### 5.1. Главная функция `main()`
 
-![Главное меню](flow_main.png)
+![Главное меню](4.drawio.png)
 
 ### 5.2. Проверка параметров `validate_parameters()`
 
-![Проверка параметров](flow_validate_parameters.png)
+![Проверка параметров](6.drawio.png)
 
 ### 5.3. Расчёт площади `area_triangle()`
 
-![Расчёт площади](flow_area_triangle.png)
+![Расчёт площади](1.drawio.png)
 
 ### 5.4. Вывод параметров `print_parameters()`
 
-![Вывод параметров](flow_print_parameters.png)
+![Вывод параметров](5.drawio.png)
 
 ### 5.5. Рисование `draw_triangle()`
 
-![Рисование контура](flow_draw_triangle.png)
+![Рисование контура](3.drawio.png)
 
 ### 5.6. Вывод определения `definition_triangle()`
 
-![Вывод определения](flow_definition_triangle.png)
+![Вывод определения](2.drawio.png)
 
 ## 6. Тестирование
 
